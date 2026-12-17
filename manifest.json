@@ -1,0 +1,106 @@
+{
+  "r1": {
+    "nom": "Poulet, riz et courgettes",
+    "alt": "Poulet, riz et courgettes",
+    "description": "Poulet au four · riz · courgettes",
+    "categorie": "Recette principale",
+    "webp": "images/webp/r1.webp",
+    "jpg": "images/jpg/r1.jpg"
+  },
+  "r2": {
+    "nom": "Steak haché 5 %, pâtes et épinards",
+    "alt": "Steak haché 5 %, pâtes et épinards",
+    "description": "Steak haché · pâtes · épinards",
+    "categorie": "Recette principale",
+    "webp": "images/webp/r2.webp",
+    "jpg": "images/jpg/r2.jpg"
+  },
+  "r3": {
+    "nom": "Poulet, patate douce et haricots verts",
+    "alt": "Poulet, patate douce et haricots verts",
+    "description": "Poulet · patate douce · haricots verts",
+    "categorie": "Recette principale",
+    "webp": "images/webp/r3.webp",
+    "jpg": "images/jpg/r3.jpg"
+  },
+  "shak": {
+    "nom": "Shakshuka aux œufs",
+    "alt": "Shakshuka aux œufs",
+    "description": "4 œufs · tomate · poivron · lentilles corail · pain · skyr",
+    "categorie": "Recette principale",
+    "webp": "images/webp/shak.webp",
+    "jpg": "images/jpg/shak.jpg"
+  },
+  "carbo": {
+    "nom": "Pâtes carbonara légère aux courgettes",
+    "alt": "Pâtes carbonara légère aux courgettes",
+    "description": "Pâtes · jambon blanc · courgettes · crème · parmesan",
+    "categorie": "Recette principale",
+    "webp": "images/webp/carbo.webp",
+    "jpg": "images/jpg/carbo.jpg"
+  },
+  "gratin": {
+    "nom": "Gratin de riz à la bolognaise",
+    "alt": "Gratin de riz à la bolognaise",
+    "description": "Riz · steak haché · champignons · tomate · fromage",
+    "categorie": "Recette principale",
+    "webp": "images/webp/gratin.webp",
+    "jpg": "images/jpg/gratin.jpg"
+  },
+  "curry": {
+    "nom": "Poulet curry coco et patate douce",
+    "alt": "Poulet curry coco et patate douce",
+    "description": "Poulet · patate douce · champignons · tomates cerises · coco",
+    "categorie": "Recette principale",
+    "webp": "images/webp/curry.webp",
+    "jpg": "images/jpg/curry.jpg"
+  },
+  "fondants": {
+    "nom": "Fondants banane-noisette",
+    "alt": "Fondants banane-noisette",
+    "description": "Banane · purée de noisettes · cacao",
+    "categorie": "Dessert",
+    "webp": "images/webp/fondants.webp",
+    "jpg": "images/jpg/fondants.jpg"
+  },
+  "pdj": {
+    "nom": "Skyr, granola et fruit",
+    "alt": "Skyr, granola et fruit",
+    "description": "Skyr · granola · pomme",
+    "categorie": "Repas fixe",
+    "webp": "images/webp/pdj.webp",
+    "jpg": "images/jpg/pdj.jpg"
+  },
+  "brunch": {
+    "nom": "Brunch complet",
+    "alt": "Brunch complet",
+    "description": "Skyr · granola · fruit · 3 œufs · 2 tranches de pain au levain",
+    "categorie": "Repas fixe",
+    "webp": "images/webp/brunch.webp",
+    "jpg": "images/jpg/brunch.jpg"
+  },
+  "boite": {
+    "nom": "Boîte poulet-riz",
+    "alt": "Boîte poulet-riz",
+    "description": "Poulet · riz · légumes",
+    "categorie": "Repas fixe",
+    "webp": "images/webp/boite.webp",
+    "jpg": "images/jpg/boite.jpg"
+  },
+  "col": {
+    "nom": "Skyr, fruit et noix",
+    "alt": "Skyr, fruit et noix",
+    "description": "Skyr · poire · noix",
+    "categorie": "Repas fixe",
+    "webp": "images/webp/col.webp",
+    "jpg": "images/jpg/col.jpg"
+  },
+  "boiteG": {
+    "nom": "2e portion du gratin",
+    "alt": "Gratin de riz à la bolognaise",
+    "description": "Riz · steak haché · champignons · tomate · fromage",
+    "categorie": "Repas fixe",
+    "webp": "images/webp/gratin.webp",
+    "jpg": "images/jpg/gratin.jpg"
+  }
+}

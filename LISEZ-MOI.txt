@@ -1,0 +1,19 @@
+ASSIETTE PRÊTE — PACK ILLUSTRATIONS
+Source : fichier Assiette Prête.html fourni le 17 décembre 2026.
+
+Contenu
+- 12 illustrations originales générées : 7 recettes de R, les fondants banane-noisette de l’onglet Recettes, et 4 repas fixes de FIX.
+- Deux formats de chaque image (512 × 512 pixels) : WebP optimisé, JPEG compatible.
+- manifest.json et images-recettes.js : correspondance par identifiant de recette.
+- Apercu_Assiette_Prete.html : aperçu autonome des images dans une maquette du widget.
+
+Installation
+1. Extraire le ZIP. Conserver les dossiers images/webp et images/jpg.
+2. Dans le projet du widget, importer ou héberger les fichiers du format pris en charge.
+3. Utiliser les identifiants de R (r1, r2, r3, shak, carbo, gratin, curry) plutôt que le titre ou la date pour choisir l’illustration. Pour les repas FIX, voir le manifest.
+4. Si le widget reçoit un objet slot de l'application, images-recettes.js donne un exemple de résolution du chemin. Sinon lire l'identifiant transmis par son propre mécanisme de sélection.
+5. Pour boiteG (reste du gratin), réutiliser l'image gratin. Les fondants n'ont pas d'identifiant R dans le fichier original ; fondants est une clé ajoutée uniquement pour l'image.
+6. Sur un widget HTML, une image carrée peut être placée à gauche avec object-fit: cover; border-radius: 20px; idéalement sans recadrage excessif. Un cercle peut couper des accompagnements comme le pain et le skyr.
+
+Le fichier source ne contient pas l'implémentation du widget iOS. Selon sa technologie, les images doivent être hébergées, importées comme ressources ou encodées. Le code de cet aperçu ne remplace pas le widget réel.
+Pour repas plaisir, restaurant, repas de secours, fêtes et ski : la composition étant variable, aucun visuel unique ne peut garantir une correspondance exacte. Utiliser une image correspondant effectivement à l'option retenue, ou une icône neutre si celle-ci n'est pas définie. Les images des repas fixes ne correspondent pas aux quantités au gramme près. Les versions d'assaisonnement, de portions et de fruits varieront ; les images sont illustratives, pas des photographies de portions réellement pesées.
